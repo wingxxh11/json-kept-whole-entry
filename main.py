@@ -1,7 +1,8 @@
 """Write the JSON cleanup Node program text.
 
-Survival-filter family: a record is kept only the first time its
-id is seen, survivors untouched, then numeric order. Fuzzed exact
+Survival-filter family: one pass O(n) plus sort — a record is kept
+only the first time its id is seen, duplicates are dropped whatever
+payload they carry, survivors untouched, then numeric order. Fuzzed exact
 against a reference on empty, negative, duplicate-payload,
 field-preservation and large safe-integer cases; 580 characters,
 inside the 1-1000 gate.
